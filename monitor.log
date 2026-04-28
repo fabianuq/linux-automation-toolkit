@@ -1,0 +1,21 @@
+System Monitoring Report
+Tue Apr 28 06:36:20 AM UTC 2026
+CPU Load: 
+ 06:36:20 up  1:13,  1 user,  load average: 0.00, 0.00, 0.00
+Disk Usage: 
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              680M  1.1M  679M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   24G  6.7G   16G  30% /
+tmpfs                              1.7G     0  1.7G   0% /dev/shm
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs                              1.7G     0  1.7G   0% /tmp
+/dev/sda2                          2.0G   98M  1.7G   6% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              340M  8.0K  340M   1% /run/user/1000
+Memory Usage: 
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       441Mi       2.5Gi       1.1Mi       608Mi       2.9Gi
+Swap:          3.8Gi          0B       3.8Gi
+----------------------
